@@ -1,0 +1,17 @@
+# Build outputs
+c/captcha
+c/*.dSYM/
+java/*.class
+csharp/bin/
+csharp/obj/
+go/captcha
+rust/target/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Test scratch
+*.png.tmp
+out.png
